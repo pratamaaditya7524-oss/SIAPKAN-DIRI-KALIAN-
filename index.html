@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siapkan Diri Kalian untuk FGHS!</title>
+    <style>
+        /* Nuansa Hijau Estetik */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #e8f5e9; /* Hijau pucat */
+            font-family: 'Poppins', sans-serif;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            background: white;
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            border: 3px solid #66bb6a;
+            max-width: 450px;
+            width: 90%;
+            position: relative;
+        }
+
+        h1 {
+            color: #2e7d32; /* Hijau Tua */
+            font-size: 26px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #4caf50;
+            font-weight: 500;
+            margin-bottom: 25px;
+        }
+
+        .sticker {
+            width: 160px;
+            height: auto;
+            margin-bottom: 15px;
+            border-radius: 15px;
+        }
+
+        .btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 15px 35px;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        #yesBtn {
+            background-color: #43a047;
+            color: white;
+        }
+
+        #yesBtn:hover {
+            background-color: #2e7d32;
+            transform: scale(1.1);
+        }
+
+        #noBtn {
+            background-color: #ff8a65; /* Warna kontras agar terlihat */
+            color: white;
+            position: relative;
+            z-index: 999;
+        }
+
+        /* Pesan setelah klik Yes */
+        #successMessage {
+            display: none;
+            animation: fadeIn 0.5s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div id="content">
+            <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMmo0Z3R6ZzR6ZzR6ZzR6ZzR6ZzR6ZzR6ZzR6ZzR6ZzR6ZzR6Jm10PXNm/v1.Y2lkPTc5MGI3NjExMHF3bnA4YXo5M3R4Y2Z6bnA5amF6eXN4bmR6eXN4bmR6eXN4bmR6ZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/L1VXC59TUiR3yC5T18/giphy.gif" alt="Semangat Sticker" class="sticker">
+            
+            <h1>Siapkan Diri Kalian untuk FGHS! 🌿</h1>
+            <p>Siap maki untuk konser bersama?</p>
+            
+            <div class="btn-group">
+                <button id="yes
